@@ -1,4 +1,4 @@
-**Welcome to the server wiki!**
+### **Welcome to the server wiki!**
 
 Client Installation
 
