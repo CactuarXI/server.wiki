@@ -42,4 +42,11 @@ Some abilities and weapon skills have been adjusted in power and/or function on 
 
 * Divine Seal: Divine seal can now power up Light based elemental or hybrid weapon skills. The seal charge will be consumed upon use of a compatible weapon skill. This ability has special exceptions for staff weapon skills that have a chance to deal Light OR Dark damage. In such cases, the seal will be 100% effective even if Dark is the element chosen.
 
+### Blast Arrow/Blast Shot
+* These Archery/Marksmanship weapon skills now have a unique mechanic. They are effectively a melee/ranged hybrid weapon skill. They have a short range and the damage calculation now takes into account your main hand weapon damage in addition to your ranged weapon damage. 
+
+### Other Weapon Skills
+
+* Many of the weapon skills have had their fTP and stat modifiers adjusted to make them competitive.
+
 
