@@ -4,6 +4,6 @@
 
 [Approved Addons](https://github.com/CactuarXI/server/wiki/Approved-Addons)
 
-Server Guide
+[Server Guide](https://github.com/CactuarXI/server/wiki/Server-Guide)
 
 
