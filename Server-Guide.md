@@ -24,6 +24,13 @@ Cactuar utilizes a custom 75/75 job system. This system allows players to mix an
 
 * Players can use gear that their sub job can equip. This can be done by using the '!flip' and '!dw' commands ingame or by utilizing the ingame gearset feature.
 
+* Players inherit the highest skill ranks on their 2 selected jobs.
+
+>  * Example: PLD has an A+ Sword skill. If you were BLM/PLD, you would have an A+ sword skill. This logic applies to any combat/magic skill.
+
+* Players gain access to weapon skills that their sub job can use. 
+
+
 ## Systems
 
 * All jobs have access to rank 1 dual wield. 
